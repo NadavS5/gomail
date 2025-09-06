@@ -1,0 +1,1 @@
+export SMTP_PASSWORD="examplepassword"
